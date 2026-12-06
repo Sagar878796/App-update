@@ -2,255 +2,228 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b18">
+<title>SD TV LIVE</title>
 
-    <title>SDTV LIVE - Official APK Download</title>
-
-    <meta name="description" content="Download the latest SDTV LIVE APK.">
-
-    <meta name="theme-color" content="#0f172a">
-
-    <style>
-        :root {
-            --red-color: #ff3131;
-            --yellow-color: #ffde59;
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            background: var(--bg-color);
-            color: white;
-            margin: 0;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            text-align: center;
-            min-height: 100vh;
-            justify-content: center;
-        }
-
-        .container {
-            max-width: 600px;
-            width: 90%;
-            padding: 40px 20px;
-        }
-
-        .logo {
-            font-size: clamp(3rem, 12vw, 5rem);
-            font-weight: 800;
-            margin-bottom: 10px;
-            letter-spacing: -2px;
-            white-space: nowrap;
-        }
-
-        .prt {
-            color: var(--red-color);
-            text-shadow: 0 0 15px rgba(255,49,49,0.3);
-        }
-
-        .stream {
-            color: var(--yellow-color);
-            text-shadow: 0 0 15px rgba(255,222,89,0.3);
-        }
-
-        .tagline {
-            font-size: 1.1rem;
-            color: #94a3b8;
-            margin-bottom: 50px;
-            line-height: 1.5;
-        }
-
-        .download-card {
-            background: var(--card-bg);
-            padding: 45px 25px;
-            border-radius: 25px;
-            box-shadow: 0 15px 35px rgba(0,0,0,0.4);
-            border: 1px solid rgba(255,255,255,0.05);
-        }
-
-        .btn-download {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(45deg, var(--red-color), #cc0000);
-            color: white;
-            padding: 25px 20px;
-            font-size: 1.5rem;
-            font-weight: bold;
-            text-decoration: none;
-            border-radius: 60px;
-            box-shadow: 0 8px 25px rgba(255,49,49,0.35);
-            transition: 0.3s;
-            margin-bottom: 30px;
-            cursor: pointer;
-            min-height: 100px;
-        }
-
-        .btn-download:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 30px rgba(255,49,49,0.5);
-        }
-
-        .stats {
-            display: flex;
-            justify-content: space-around;
-            gap: 10px;
-            margin-top: 10px;
-            font-size: 1rem;
-            color: #cbd5e1;
-        }
-
-        .stat-item b {
-            color: var(--yellow-color);
-            display: block;
-            font-size: 1.5rem;
-            margin-bottom: 5px;
-        }
-
-        .guide-section {
-            margin-top: 40px;
-            text-align: left;
-            background: rgba(255,255,255,0.05);
-            padding: 30px;
-            border-radius: 20px;
-        }
-
-        .guide-section h3 {
-            color: var(--yellow-color);
-            margin-top: 0;
-            font-size: 1.4rem;
-        }
-
-        .step {
-            margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-            font-size: 1rem;
-            color: #e2e8f0;
-            line-height: 1.5;
-        }
-
-        .step-num {
-            background: var(--red-color);
-            color: white;
-            width: 30px;
-            height: 30px;
-            border-radius: 50%;
-            display: inline-flex;
-            justify-content: center;
-            align-items: center;
-            margin-right: 15px;
-            font-weight: bold;
-            flex-shrink: 0;
-        }
-
-        .footer-text {
-            margin-top: 30px;
-            color: #64748b;
-            font-size: 0.85rem;
-        }
-
-        @media(max-width: 400px) {
-            .download-card {
-                padding: 30px 15px;
-            }
-
-            .stats {
-                font-size: 0.8rem;
-            }
-
-            .stat-item b {
-                font-size: 1.2rem;
-            }
-
-            .btn-download {
-                font-size: 1.2rem;
-            }
-        }
-    </style>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:Arial,sans-serif;
+  color:#fff;
+  background:#080b18;
+  overflow-x:hidden;
+}
+body:before{
+  content:"";
+  position:fixed;
+  width:350px;height:350px;
+  background:#5425ff;
+  filter:blur(150px);
+  opacity:.35;
+  top:5%;left:-120px;
+  z-index:-1;
+}
+body:after{
+  content:"";
+  position:fixed;
+  width:350px;height:350px;
+  background:#00c8ff;
+  filter:blur(150px);
+  opacity:.22;
+  right:-130px;bottom:5%;
+  z-index:-1;
+}
+header{
+  display:flex;align-items:center;
+  justify-content:space-between;
+  padding:20px 6%;
+  border-bottom:1px solid #ffffff15;
+  background:#080b18cc;
+  position:sticky;top:0;z-index:10;
+  backdrop-filter:blur(15px);
+}
+.logo{
+  font-size:23px;font-weight:900;
+  letter-spacing:1px;
+  background:linear-gradient(90deg,#00d9ff,#a879ff);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.live{
+  color:#ff416c;font-size:12px;
+  border:1px solid #ff416c;
+  padding:6px 11px;border-radius:20px;
+}
+.container{padding:30px 6%}
+.hero{
+  text-align:center;
+  padding:65px 20px;
+  border:1px solid #ffffff20;
+  border-radius:25px;
+  background:linear-gradient(135deg,#161b37dd,#10172bdd);
+  box-shadow:0 15px 60px #0008;
+  position:relative;overflow:hidden;
+}
+.hero:before{
+  content:"";position:absolute;
+  width:220px;height:220px;
+  background:#5b36ff;
+  filter:blur(100px);
+  top:-100px;left:35%;
+}
+.hero>*{position:relative}
+.tag{
+  display:inline-block;
+  color:#9deaff;
+  border:1px solid #00c8ff55;
+  background:#00c8ff12;
+  padding:8px 15px;border-radius:30px;
+  font-size:12px;margin-bottom:22px;
+}
+h1{
+  font-size:clamp(35px,8vw,65px);
+  line-height:1.1;margin-bottom:18px;
+}
+.gradient{
+  background:linear-gradient(90deg,#00d9ff,#a879ff);
+  -webkit-background-clip:text;color:transparent;
+}
+.hero p{
+  color:#aeb8d0;line-height:1.7;
+  max-width:500px;margin:0 auto 28px;
+}
+.buttons{
+  display:flex;gap:12px;
+  justify-content:center;flex-wrap:wrap;
+}
+.btn{
+  text-decoration:none;
+  padding:14px 23px;border-radius:13px;
+  font-weight:bold;display:inline-block;
+  transition:.3s;
+}
+.primary{
+  color:#080b18;
+  background:linear-gradient(90deg,#00d9ff,#9b78ff);
+  box-shadow:0 5px 25px #00c8ff35;
+}
+.secondary{
+  color:#fff;border:1px solid #ffffff35;
+  background:#ffffff0c;
+}
+.btn:hover{transform:translateY(-3px)}
+.section-title{
+  font-size:21px;margin:35px 0 17px;
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:14px;
+}
+.card{
+  padding:22px 15px;
+  border-radius:18px;
+  border:1px solid #ffffff18;
+  background:linear-gradient(145deg,#ffffff12,#ffffff04);
+  backdrop-filter:blur(12px);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  border-color:#00c8ff88;
+}
+.card .emoji{font-size:30px;margin-bottom:13px}
+.card h3{font-size:15px;margin-bottom:7px}
+.card p{font-size:12px;color:#9da9c4;line-height:1.5}
+.update{
+  margin-top:35px;
+  text-align:center;
+  padding:30px 20px;
+  border-radius:20px;
+  background:linear-gradient(120deg,#25205a,#142b50);
+  border:1px solid #8b75ff55;
+}
+.update p{color:#b9c3df;margin:12px 0 20px}
+footer{
+  text-align:center;padding:30px 15px;
+  color:#75809c;font-size:12px;
+  border-top:1px solid #ffffff15;
+  margin-top:40px;
+}
+@media(min-width:650px){
+  .cards{grid-template-columns:repeat(4,1fr)}
+}
+</style>
 </head>
 
 <body>
 
-<div class="container">
+<header>
+  <div class="logo">✦ SD TV LIVE</div>
+  <div class="live">● LIVE</div>
+</header>
 
-    <!-- SDTV LIVE LOGO -->
+<main class="container">
 
-    <div class="logo">
-        <span class="prt">SDTV</span><span class="stream">LIVE</span>
-    </div>
-
-    <p class="tagline">
-        Live Cricket, Movies & Premium Shows for Free!
+  <section class="hero">
+    <div class="tag">✦ NEXT GENERATION ENTERTAINMENT</div>
+    <h1>Entertainment<br><span class="gradient">Beyond Limits.</span></h1>
+    <p>
+      Your entertainment world in one place.
+      Experience a modern streaming interface
+      designed for your screen.
     </p>
 
-    <!-- DOWNLOAD CARD -->
+    <div class="buttons">
+      <a class="btn primary" href="https://raw.githubusercontent.com/Sagar878796/New-application/refs/heads/main/SDTVLIVE_1.0.0.apk">⬇ DOWNLOAD APP</a>
+      <a class="btn secondary" href="https://raw.githubusercontent.com/Sagar878796/New-application/refs/heads/main/SDTVLIVE_1.0.0.apk">▶ OPEN PLAYLIST</a>
+    </div>
+  </section>
 
-    <div class="download-card">
+  <h2 class="section-title">✦ Explore Experience</h2>
 
-        <a
-            class="btn-download"
-            href="intent://raw.githubusercontent.com/Sagar878796/App-link.apk/refs/heads/main/SDTV_LIVE.apk#Intent;scheme=https;package=com.android.chrome;end"
-        >
-            🚀 DOWNLOAD APK
-        </a>
-
-        <div class="stats">
-
-            <div class="stat-item">
-                <b>1M+</b>
-                Downloads
-            </div>
-
-            <div class="stat-item">
-                <b>v3.4.0</b>
-                Version
-            </div>
-
-            <div class="stat-item">
-                <b>4.9 ⭐</b>
-                Rating
-            </div>
-
-        </div>
-
+  <section class="cards">
+    <div class="card">
+      <div class="emoji">📡</div>
+      <h3>Live TV</h3>
+      <p>Access your available live channels.</p>
     </div>
 
-    <!-- INSTALLATION GUIDE -->
-
-    <div class="guide-section">
-
-        <h3>Kaise Install Karein?</h3>
-
-        <div class="step">
-            <span class="step-num">1</span>
-            Download button par click karein.
-        </div>
-
-        <div class="step">
-            <span class="step-num">2</span>
-            Chrome browser mein APK download karein.
-        </div>
-
-        <div class="step">
-            <span class="step-num">3</span>
-            APK install karein aur maze lein!
-        </div>
-
+    <div class="card">
+      <div class="emoji">🎬</div>
+      <h3>Entertainment</h3>
+      <p>Enjoy your entertainment collection.</p>
     </div>
 
-    <p class="footer-text">
-        SDTV LIVE - Official APK Download Page
-    </p>
+    <div class="card">
+      <div class="emoji">⚡</div>
+      <h3>Fast Experience</h3>
+      <p>Simple and smooth app experience.</p>
+    </div>
 
-</div>
+    <div class="card">
+      <div class="emoji">🔔</div>
+      <h3>Updates</h3>
+      <p>Check the latest app updates.</p>
+    </div>
+  </section>
+
+  <section class="update">
+    <div class="tag">APP UPDATE CENTER</div>
+    <h2>Stay Updated</h2>
+    <p>Get the latest SD TV LIVE application version.</p>
+    <a class="btn primary" href="https://raw.githubusercontent.com/Sagar878796/New-application/refs/heads/main/SDTVLIVE_1.0.0.apk">DOWNLOAD LATEST APK</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="logo">✦ SD TV LIVE</div>
+  <p style="margin-top:12px">Modern Entertainment Experience</p>
+  <p style="margin-top:8px">© 2026 SD TV LIVE</p>
+</footer>
 
 </body>
 </html>
