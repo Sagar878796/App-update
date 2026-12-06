@@ -5,13 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>SDTV LIVE - Download Official APK</title>
+    <title>SDTV LIVE - Official APK Download</title>
 
     <meta name="description" content="Download the latest SDTV LIVE APK.">
 
     <meta name="theme-color" content="#0f172a">
-
-    <link rel="icon" href="https://prtstreamapk.blogspot.com/favicon.ico">
 
     <style>
         :root {
@@ -26,7 +24,7 @@
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
             background: var(--bg-color);
             color: white;
             margin: 0;
@@ -90,19 +88,14 @@
             border-radius: 60px;
             box-shadow: 0 8px 25px rgba(255,49,49,0.35);
             transition: 0.3s;
-            margin-bottom: 35px;
+            margin-bottom: 30px;
             cursor: pointer;
-            text-transform: uppercase;
             min-height: 100px;
         }
 
         .btn-download:hover {
             transform: translateY(-3px);
             box-shadow: 0 12px 30px rgba(255,49,49,0.5);
-        }
-
-        .btn-download:active {
-            transform: scale(0.97);
         }
 
         .stats {
@@ -164,13 +157,6 @@
             font-size: 0.85rem;
         }
 
-        #download-status {
-            color: var(--yellow-color);
-            font-size: 0.9rem;
-            margin-top: 15px;
-            display: none;
-        }
-
         @media(max-width: 400px) {
             .download-card {
                 padding: 30px 15px;
@@ -193,91 +179,78 @@
 
 <body>
 
-    <div class="container">
+<div class="container">
 
-        <!-- LOGO -->
-        <div class="logo">
-            <span class="prt">SDTV</span><span class="stream">LIVE</span>
-        </div>
+    <!-- SDTV LIVE LOGO -->
 
-        <p class="tagline">
-            Live Cricket, Movies & Premium Shows for Free!
-        </p>
+    <div class="logo">
+        <span class="prt">SDTV</span><span class="stream">LIVE</span>
+    </div>
 
-        <!-- DOWNLOAD CARD -->
-        <div class="download-card">
+    <p class="tagline">
+        Live Cricket, Movies & Premium Shows for Free!
+    </p>
 
-            <a
-                id="downloadBtn"
-                class="btn-download"
-                href="https://raw.githubusercontent.com/Sagar878796/App-link.apk/refs/heads/main/SDTV_LIVE.apk"
-                download="SDTV_LIVE.apk"
-                rel="noopener">
-                🚀 DOWNLOAD APK
-            </a>
+    <!-- DOWNLOAD CARD -->
 
-            <div class="stats">
+    <div class="download-card">
 
-                <div class="stat-item">
-                    <b>1M+</b>
-                    Downloads
-                </div>
+        <a
+            class="btn-download"
+            href="intent://raw.githubusercontent.com/Sagar878796/App-link.apk/refs/heads/main/SDTV_LIVE.apk#Intent;scheme=https;package=com.android.chrome;end"
+        >
+            🚀 DOWNLOAD APK
+        </a>
 
-                <div class="stat-item">
-                    <b>v3.4.0</b>
-                    Version
-                </div>
+        <div class="stats">
 
-                <div class="stat-item">
-                    <b>4.9 ⭐</b>
-                    Rating
-                </div>
-
+            <div class="stat-item">
+                <b>1M+</b>
+                Downloads
             </div>
 
-            <p id="download-status">
-                Your download is starting...
-            </p>
-
-        </div>
-
-        <!-- INSTALLATION GUIDE -->
-        <div class="guide-section">
-
-            <h3>Kaise Install Karein?</h3>
-
-            <div class="step">
-                <span class="step-num">1</span>
-                Download button par click karein.
+            <div class="stat-item">
+                <b>v3.4.0</b>
+                Version
             </div>
 
-            <div class="step">
-                <span class="step-num">2</span>
-                Settings mein Unknown Sources ko On karein.
-            </div>
-
-            <div class="step">
-                <span class="step-num">3</span>
-                APK ko install karein aur maze lein!
+            <div class="stat-item">
+                <b>4.9 ⭐</b>
+                Rating
             </div>
 
         </div>
-
-        <p class="footer-text">
-            SDTV LIVE - Official APK Download Page
-        </p>
 
     </div>
 
-    <script>
-        const downloadBtn = document.getElementById("downloadBtn");
-        const statusText = document.getElementById("download-status");
+    <!-- INSTALLATION GUIDE -->
 
-        downloadBtn.addEventListener("click", function() {
-            statusText.style.display = "block";
-            statusText.textContent = "Opening APK download...";
-        });
-    </script>
+    <div class="guide-section">
+
+        <h3>Kaise Install Karein?</h3>
+
+        <div class="step">
+            <span class="step-num">1</span>
+            Download button par click karein.
+        </div>
+
+        <div class="step">
+            <span class="step-num">2</span>
+            Chrome browser mein APK download karein.
+        </div>
+
+        <div class="step">
+            <span class="step-num">3</span>
+            APK install karein aur maze lein!
+        </div>
+
+    </div>
+
+    <p class="footer-text">
+        SDTV LIVE - Official APK Download Page
+    </p>
+
+</div>
 
 </body>
 </html>
